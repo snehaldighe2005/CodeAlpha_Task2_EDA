@@ -45,11 +45,11 @@ Dataset Features:
 4. Technologies Used
 
 Technology| Purpose
-Python| Programming
-Pandas| Data analysis
-NumPy| Numerical calculations
+    Python| Programming
+    Pandas| Data analysis
+     NumPy| Numerical calculations
 Matplotlib| Visualization
-Seaborn| Statistical visualization
+   Seaborn| Statistical visualization
 
 5. Project Implementation
 
