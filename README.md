@@ -2,147 +2,145 @@ CodeAlpha Internship – Task 2
 
 Exploratory Data Analysis (EDA)
 
+Students Performance Analysis
+
+---
+
 1. Project Overview
 
-This project focuses on Exploratory Data Analysis (EDA) using Python.
+This project performs Exploratory Data Analysis (EDA) on the Students Performance dataset using Python.
 
-The main objective is to analyze a Student Performance dataset, understand patterns in student scores, perform statistical analysis, and create meaningful visualizations.
+Key Highlights:
 
-2. Dataset
+- Dataset: 1,000 student records
+- Programming Language: Python
+- Main Focus: Student academic performance analysis
+- Visualization: Charts and correlation heatmap
 
-Dataset Name: Student Performance in Exams
+2. Dataset Information
 
-Dataset Source: Kaggle
+- Dataset Name: Students Performance in Exams
+- Total Records: 1,000
+- Source: "Kaggle Dataset" (https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)
 
-"Download Student Performance Dataset" (https://www.kaggle.com/datasets/spscientist/students-performance-in-exams)
-
-The dataset contains information about:
+Dataset Features:
 
 - Gender
 - Race/Ethnicity
 - Parental Level of Education
 - Lunch
 - Test Preparation Course
-- Maths Score
+- Math Score
 - Reading Score
 - Writing Score
 
-3. Technologies Used
+3. Project Objectives
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Data Inspection: Understand dataset structure and data types.
+- Data Cleaning: Identify missing and duplicate values.
+- Data Analysis: Calculate average, mean, median, minimum and maximum marks.
+- Performance Analysis: Compare student scores.
+- Data Visualization: Present findings through charts.
 
-4. Project Objectives
+4. Technologies Used
 
-- Load and understand the dataset.
-- Identify missing values.
-- Detect duplicate records.
-- Clean and preprocess the data.
-- Perform statistical analysis.
-- Calculate average student marks.
-- Analyze student performance.
-- Create data visualizations.
-- Extract meaningful insights.
+Technology| Purpose
+Python| Programming
+Pandas| Data analysis
+NumPy| Numerical calculations
+Matplotlib| Visualization
+Seaborn| Statistical visualization
 
 5. Project Implementation
 
-Step 1: Import Libraries
+Step 1: Data Loading
 
-Imported Pandas, NumPy, Matplotlib and Seaborn.
+- Load the CSV dataset using Pandas.
 
-Step 2: Load Dataset
+Step 2: Data Inspection
 
-Loaded the Student Performance dataset using Pandas.
+- Check rows, columns, data types and statistical summaries.
 
-Step 3: Data Inspection
+Step 3: Data Cleaning
 
-Examined dataset information, shape, columns and statistical summary.
+- Identify missing values and duplicates.
+- Clean the dataset.
 
-Step 4: Missing Value Detection
+Step 4: Data Analysis
 
-Checked missing values in all dataset columns.
+- Calculate average marks.
+- Compare performance by gender.
+- Analyze test preparation results.
 
-Step 5: Duplicate Detection
+Step 5: Data Visualization
 
-Identified duplicate records in the dataset.
-
-Step 6: Data Cleaning
-
-Removed duplicate records and handled missing values.
-
-Step 7: Statistical Analysis
-
-Calculated average, maximum, minimum and median marks.
-
-Step 8: Performance Analysis
-
-Compared average marks by gender and maths scores by test preparation course.
-
-Step 9: Data Visualization
-
-Created charts to understand student performance and score relationships.
+- Create charts to understand student performance.
 
 6. Data Visualizations
 
-The project includes the following visualizations:
+1. Maths Score Distribution
 
-1. Maths Score Distribution: Shows the distribution of students' maths scores.
-2. Average Marks by Gender: Compares average marks between gender groups.
-3. Correlation Heatmap: Displays relationships between maths, reading and writing scores.
+Shows the distribution of students' Mathematics scores.
+
+"Maths Score Distribution" (./maths_distribution.png)
+
+2. Average Marks by Gender
+
+Compares average marks between male and female students.
+
+"Average Marks by Gender" (./average_marks_gender.png)
+
+3. Correlation Between Student Scores
+
+Shows relationships between Mathematics, Reading and Writing scores.
+
+"Correlation Heatmap" (./correlation_heatmap.png)
 
 7. Project Structure
 
 CodeAlpha_Task2_EDA/
 │
+├── README.md
 ├── task2_eda.py
 ├── StudentsPerformance.csv
 ├── cleaned_dataset.csv
 ├── maths_distribution.png
 ├── average_marks_gender.png
-├── correlation_heatmap.png
-└── README.md
+└── correlation_heatmap.png
 
-8. Installation
+8. Installation and Execution
 
-Install the required Python libraries:
+Install Required Libraries:
 
 pip install pandas numpy matplotlib seaborn
 
-9. How to Run the Project
+Clone Repository:
 
-1. Download or clone the project repository.
-2. Open the project folder in VS Code.
-3. Make sure the CSV dataset is inside the project folder.
-4. Install the required libraries.
-5. Run the following command:
+git clone https://github.com/snehaldighe2005/CodeAlpha_Task2_EDA.git
+
+Run Python Program:
 
 python task2_eda.py
 
-10. Output
+9. Project Outputs
 
-The project generates:
+- Cleaned Dataset: "cleaned_dataset.csv"
+- Maths Distribution: "maths_distribution.png"
+- Average Marks Chart: "average_marks_gender.png"
+- Correlation Heatmap: "correlation_heatmap.png"
 
-- Dataset analysis results.
-- Statistical information.
-- Student performance comparisons.
-- Three visualization charts.
-- Cleaned dataset in CSV format.
+10. Conclusion
 
-11. Conclusion
+This project provided practical experience in Exploratory Data Analysis using Python.
 
-This project demonstrates how Exploratory Data Analysis can be performed using Python.
+I learned to load, inspect, clean, analyze and visualize data using Pandas, NumPy, Matplotlib and Seaborn.
 
-The dataset was inspected, cleaned and analyzed using Pandas and NumPy. Matplotlib and Seaborn were used to create visualizations.
+11. Internship Details
 
-The analysis helps understand student performance, identify patterns and explore relationships between different subject scores.
+- Organization: CodeAlpha
+- Internship Task: Task 2
+- Project: Exploratory Data Analysis
+- Domain: Data Analytics
 
-12. Internship
+---
 
-Organization: CodeAlpha
-
-Task: Task 2 – Exploratory Data Analysis (EDA)
-
-Domain: Python Programming and Data Analysis
