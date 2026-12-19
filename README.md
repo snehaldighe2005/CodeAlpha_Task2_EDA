@@ -96,11 +96,9 @@ Shows relationships between Mathematics, Reading and Writing scores.
 
 "Correlation Heatmap" (./correlation_heatmap.png)
 
-7. Project Structure
-
+Project Structure
+text
 CodeAlpha_Task2_EDA/
-│
-|
 ├── README.md
 ├── task2_eda.py
 ├── StudentsPerformance.csv
