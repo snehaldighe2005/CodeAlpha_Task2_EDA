@@ -100,6 +100,7 @@ Shows relationships between Mathematics, Reading and Writing scores.
 
 CodeAlpha_Task2_EDA/
 │
+|
 ├── README.md
 ├── task2_eda.py
 ├── StudentsPerformance.csv
