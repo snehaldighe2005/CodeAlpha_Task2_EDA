@@ -182,19 +182,28 @@ The analysis helped me understand students' academic performance, compare scores
 
 Overall, this project enhanced my understanding of data analysis, statistical techniques, and data visualization. It also strengthened my practical skills in working with real-world datasets.
 
-<h2>🎓11. Internship Details</h2>
+<h2>👩‍💻 11. Author</h2>
 
-<pre>
-Organization : CodeAlpha
-Internship Task : Task 2
-Project Title : Exploratory Data Analysis (EDA)
-Domain : Data Analytics
-</pre>
+<p>
+  👩‍💻 <b>Snehal Dighe</b><br>
+  🎓 BCS Graduate | Aspiring Data Analyst
+</p>
+
+<p>
+  🔗 <b>GitHub:</b>
+  <a href="https://github.com/snehaldighe2005">
+    Visit My GitHub Profile
+  </a>
+</p>
+
+<hr>
+
+<h3 align="center">⭐ Thank You for Visiting My Project! ⭐</h3>
 
 <p align="center">
-<b>Developed as part of the CodeAlpha Internship Program.</b>
+  If you find this project useful, consider giving this repository a ⭐ star!
 </p>
 
 <p align="center">
-Thank You for Visiting My Project! 😊
+  <b>Developed with Python | CodeAlpha Data Analytics Internship</b>
 </p>
