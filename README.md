@@ -1,8 +1,19 @@
-<h1 align="center">CodeAlpha Internship – Task 2</h1>
+
+<h1 align="center">📊 CodeAlpha Internship – Task 2</h1>
 
 <h2 align="center">Exploratory Data Analysis (EDA)</h2>
 
 <h3 align="center">Students Performance Analysis</h3>
+
+<p align="center">
+ <b>📊 Data Analysis</b> &nbsp;|&nbsp;
+  🐍 <b>Python</b> &nbsp;|&nbsp;
+  📈 <b>Data Visualization</b>
+</p>
+
+
+<hr>
+
 
 <h2>📌1. Project Overview</h2>
 
